@@ -1,6 +1,632 @@
 Couldn't find '/home/runner/.ollama/id_ed25519'. Generating new private key.
 Your new public key is: 
 
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOdzE3wnGG2UOnsHMZLHgCyVOT/fj1//ot8zSwIgxmdr
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGwkGDW7ub6JwZvo2uAMSAYCyKb0lZhpebI9ptOY+I/2
 
-Error: listen tcp 127.0.0.1:11434: bind: address already in use
+time=2026-12-20T08:47:31.600-08:00 level=INFO source=routes.go:2533 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_DIR: OLLAMA_KV_CACHE_DISK_SIZE: OLLAMA_KV_CACHE_DISK_TTL: OLLAMA_KV_CACHE_POLICY: OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/home/runner/.ollama/models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:0 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+time=2026-12-20T08:47:31.600-08:00 level=INFO source=routes.go:2535 msg="Ollama cloud disabled: false"
+time=2026-12-20T08:47:31.601-08:00 level=INFO source=images.go:1039 msg="total blobs: 0"
+time=2026-12-20T08:47:31.601-08:00 level=INFO source=images.go:1048 msg="total unused blobs removed: 0"
+time=2026-12-20T08:47:31.601-08:00 level=INFO source=routes.go:2593 msg="Listening on 127.0.0.1:11434 (version 0.40.25)"
+time=2026-12-20T08:47:31.602-08:00 level=INFO source=runner.go:60 msg="discovering available GPUs..."
+time=2026-12-20T08:47:31.669-08:00 level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=3h47m21.833642354s consecutive_failures=0
+time=2026-12-20T08:47:31.760-08:00 level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="15.6 GiB" available="14.3 GiB"
+time=2026-12-20T08:47:31.760-08:00 level=INFO source=routes.go:2649 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+[GIN] 2026/12/20 - 08:47:43 | 200 |  40.57µs |       127.0.0.1 | HEAD     "/"
+[GIN] 2026/12/20 - 08:47:43 | 200 | 175.599µs |       127.0.0.1 | GET      "/api/tags"
+[GIN] 2026/12/20 - 08:47:43 | 200 | 22.794µs |       127.0.0.1 | HEAD     "/"
+time=2026-12-20T08:47:44.324-08:00 level=INFO source=download.go:182 msg="downloading f5074b1221da in 16 273 MB part(s)"
+time=2026-12-20T08:47:58.373-08:00 level=INFO source=download.go:182 msg="downloading 43070e2d4e53 in 1 11 KB part(s)"
+time=2026-12-20T08:47:58.630-08:00 level=INFO source=download.go:182 msg="downloading 1ff5b64b61b9 in 1 799 B part(s)"
+time=2026-12-20T08:47:58.983-08:00 level=INFO source=download.go:182 msg="downloading ed11eda7790d in 1 30 B part(s)"
+[GIN] 2026/12/20 - 08:48:02 | 200 |   18.51s |       127.0.0.1 | POST     "/api/pull"
+time=2026-12-20T08:48:08.902-08:00 level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/home/runner/.ollama/models/blobs/sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f reason=cpu
+time=2026-12-20T08:48:08.902-08:00 level=INFO source=server.go:108 msg="using llama-server for model" model=/home/runner/.ollama/models/blobs/sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f
+time=2026-12-20T08:48:08.902-08:00 level=INFO source=llama_server.go:580 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /home/runner/.ollama/models/blobs/sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f --port 33771 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+time=2026-12-20T08:48:08.902-08:00 level=INFO source=sched.go:676 msg="system memory" total="15.6 GiB" free="13.9 GiB" free_swap="3.0 GiB"
+time=2026-12-20T08:48:08.902-08:00 level=INFO source=llama_server.go:1237 msg="loading model via llama-server" model=/home/runner/.ollama/models/blobs/sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f
+time=2026-12-20T08:48:08.902-08:00 level=INFO source=llama_server.go:1490 msg="waiting for llama-server to start responding"
+time=2026-12-20T08:48:08.903-08:00 level=INFO source=llama_server.go:1545 msg="waiting for llama-server to become available" status="llm server not responding"
+srv  llama_server: initializing ...
+load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-zen4.so
+cmn  common_param: common_params_print_info: build 1 (22089e2be) with GNU 13.3.1 for Linux x86_64
+cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+cmn  common_param: device_info:
+cmn  common_param:   - CPU     : AMD EPYC 9V74 80-Core Processor (15983 MiB, 15983 MiB free)
+cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | REPACK = 1 | 
+srv  init_listene: The UI is disabled
+srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+srv          init: using 5 threads for HTTP server
+srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+srv    load_model: loading model '/home/runner/.ollama/models/blobs/sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f'
+srv    load_model: local path '/home/runner/.ollama/models/blobs/sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f'
+cmn  common_fit_a: fitting params to device memory ...
+cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+common_params_fit_impl: getting device memory data for initial parameters:
+common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - Host               |                 1605 =   965 +     512 +     128                |
+common_memory_breakdown_print: |   - CPU_REPACK         |                 3204 =  3204 +       0 +       0                |
+common_params_fit_impl: projected to use 1605 MiB of host memory vs. 15983 MiB of total host memory
+common_params_fit_impl: will leave 14377 >= 1024 MiB of system memory, no changes needed
+common_fit_params: successfully fit params to free device memory
+common_fit_params: fitting params to free memory took 0.03 seconds
+llama_model_loader: loaded meta data with 25 key-value pairs and 291 tensors from /home/runner/.ollama/models/blobs/sha256-f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = llama
+llama_model_loader: - kv   1:                               general.name str              = Mistral-7B-Instruct-v0.3
+llama_model_loader: - kv   2:                          llama.block_count u32              = 32
+llama_model_loader: - kv   3:                       llama.context_length u32              = 32768
+llama_model_loader: - kv   4:                     llama.embedding_length u32              = 4096
+llama_model_loader: - kv   5:                  llama.feed_forward_length u32              = 14336
+llama_model_loader: - kv   6:                 llama.attention.head_count u32              = 32
+llama_model_loader: - kv   7:              llama.attention.head_count_kv u32              = 8
+llama_model_loader: - kv   8:                       llama.rope.freq_base f32              = 1000000.000000
+llama_model_loader: - kv   9:     llama.attention.layer_norm_rms_epsilon f32              = 0.000010
+llama_model_loader: - kv  10:                          general.file_type u32              = 15
+llama_model_loader: - kv  11:                           llama.vocab_size u32              = 32768
+llama_model_loader: - kv  12:                 llama.rope.dimension_count u32              = 128
+llama_model_loader: - kv  13:                       tokenizer.ggml.model str              = llama
+llama_model_loader: - kv  14:                         tokenizer.ggml.pre str              = default
+llama_model_loader: - kv  15:                      tokenizer.ggml.tokens arr[str,32768]   = ["<unk>", "<s>", "</s>", "[INST]", "[...
+llama_model_loader: - kv  16:                      tokenizer.ggml.scores arr[f32,32768]   = [0.000000, 0.000000, 0.000000, 0.0000...
+llama_model_loader: - kv  17:                  tokenizer.ggml.token_type arr[i32,32768]   = [2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, ...
+llama_model_loader: - kv  18:                tokenizer.ggml.bos_token_id u32              = 1
+llama_model_loader: - kv  19:                tokenizer.ggml.eos_token_id u32              = 2
+llama_model_loader: - kv  20:            tokenizer.ggml.unknown_token_id u32              = 0
+llama_model_loader: - kv  21:               tokenizer.ggml.add_bos_token bool             = true
+llama_model_loader: - kv  22:               tokenizer.ggml.add_eos_token bool             = false
+llama_model_loader: - kv  23:                    tokenizer.chat_template str              = {{ bos_token }}{% for message in mess...
+llama_model_loader: - kv  24:               general.quantization_version u32              = 2
+llama_model_loader: - type  f32:   65 tensors
+llama_model_loader: - type q4_K:  193 tensors
+llama_model_loader: - type q6_K:   33 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 4.07 GiB (4.83 BPW) 
+load: 0 unused tokens
+load: printing all EOG tokens:
+load:   - 2 ('</s>')
+load: special tokens cache size = 771
+load: token to piece cache size = 0.1731 MB
+print_info: arch                  = llama
+print_info: vocab_only            = 0
+print_info: no_alloc              = 0
+print_info: n_ctx_train           = 32768
+print_info: n_embd_inp            = 4096
+print_info: n_embd                = 4096
+print_info: n_embd_out            = 4096
+print_info: n_layer               = 32
+print_info: n_layer_all           = 32
+print_info: n_head                = 32
+print_info: n_head_kv             = 8
+print_info: n_rot                 = 128
+print_info: n_swa                 = 0
+print_info: is_swa_any            = 0
+print_info: non_causal_type       = 0
+print_info: n_embd_head_k         = 128
+print_info: n_embd_head_v         = 128
+print_info: n_gqa                 = 4
+print_info: n_embd_k_gqa          = 1024
+print_info: n_embd_v_gqa          = 1024
+print_info: f_norm_eps            = 0.0e+00
+print_info: f_norm_rms_eps        = 1.0e-05
+print_info: f_clamp_kqv           = 0.0e+00
+print_info: f_max_alibi_bias      = 0.0e+00
+print_info: f_logit_scale         = 0.0e+00
+print_info: f_attn_scale          = 0.0e+00
+print_info: f_attn_value_scale    = 0.0000
+print_info: n_ff                  = 14336
+print_info: n_expert              = 0
+print_info: n_expert_used         = 0
+print_info: n_expert_groups       = 0
+print_info: n_group_used          = 0
+print_info: causal attn           = 1
+print_info: pooling type          = -1
+print_info: rope type             = 0
+print_info: rope scaling          = linear
+print_info: freq_base_train       = 1000000.0
+print_info: freq_scale_train      = 1
+print_info: n_ctx_orig_yarn       = 32768
+print_info: rope_yarn_log_mul     = 0.0000
+print_info: rope_finetuned        = unknown
+print_info: model type            = 7B
+print_info: model params          = 7.25 B
+print_info: general.name          = Mistral-7B-Instruct-v0.3
+print_info: vocab type            = SPM
+print_info: n_vocab               = 32768
+print_info: n_merges              = 0
+print_info: BOS token             = 1 '<s>'
+print_info: EOS token             = 2 '</s>'
+print_info: UNK token             = 0 '<unk>'
+print_info: LF token              = 781 '<0x0A>'
+print_info: EOG token             = 2 '</s>'
+print_info: max token length      = 48
+load_tensors: loading model tensors, this can take a while... (load_mode = none)
+load_tensors:          CPU model buffer size =   965.52 MiB
+load_tensors:   CPU_REPACK model buffer size =  3204.00 MiB
+time=2026-12-20T08:48:09.154-08:00 level=INFO source=llama_server.go:1545 msg="waiting for llama-server to become available" status="llm server loading model"
+cmn  common_init_: added </s> logit bias = -inf
+llama_context: constructing llama_context
+llama_context: n_seq_max             = 1
+llama_context: n_ctx                 = 4096
+llama_context: n_ctx_seq             = 4096
+llama_context: n_batch               = 512
+llama_context: n_ubatch              = 512
+llama_context: causal_attn           = 1
+llama_context: flash_attn            = auto
+llama_context: kv_unified            = false
+llama_context: freq_base             = 1000000.0
+llama_context: freq_scale            = 1
+llama_context: n_rs_seq              = 0
+llama_context: rs_replay             = false
+llama_context: n_outputs_max         = 1
+llama_context: n_outputs_max_per_seq = 1
+llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:        CPU  output buffer size =     0.12 MiB
+llama_kv_cache:        CPU KV buffer size =   512.00 MiB
+llama_kv_cache: size =  512.00 MiB (  4096 cells,  32 layers,  1/1 seqs), K (f16):  256.00 MiB, V (f16):  256.00 MiB
+llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+sched_reserve: reserving ...
+resolve_fused_ops: Flash Attention enabled
+resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+resolve_fused_ops: fused DeepSeek V4 HC post enabled
+sched_reserve:        CPU compute buffer size =   128.02 MiB
+sched_reserve: graph: nodes = 1001, splits = 1, input objects = 4, input tensors = 9
+sched_reserve: reserve took 2.78 ms, sched copies = 1
+cmn          init: llama threadpool init, n_threads = 2
+cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+spec common_specu: no implementations specified for speculative decoding
+srv    load_model: prompt sharing between slots is disabled: single slot
+slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+srv    load_model: use `--cache-ram 0` to disable the prompt cache
+srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+srv          init: idle slots will be saved to prompt cache upon starting a new task
+srv          init: init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+'
+srv          init: init: chat template, thinking = 0
+srv          init: preserve_reasoning kwarg: not supported by template
+srv  server_run_i: model loaded
+srv  server_on_li: listening on http://localhost:33771
+srv  update_slots: all slots are idle
+time=2026-12-20T08:48:12.920-08:00 level=INFO source=llama_server.go:1557 msg="llama-server started in 4.02 seconds"
+time=2026-12-20T08:48:12.920-08:00 level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/mistral:latest selected=go_template renderer="" parser="" go_template="[completion tools]" chat_template=[completion] harmony=null renderer_parser=null
+time=2026-12-20T08:48:12.920-08:00 level=INFO source=sched.go:803 msg="loaded runners" count=1
+time=2026-12-20T08:48:12.920-08:00 level=INFO source=llama_server.go:1490 msg="waiting for llama-server to start responding"
+time=2026-12-20T08:48:12.920-08:00 level=INFO source=llama_server.go:1557 msg="llama-server started in 4.02 seconds"
+srv  server_strea: conv_id= (empty=1)
+slot       select: id  0 | task -1 |  - skipping, slot is empty
+slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+srv  update_promp: updating prompt cache
+srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 4096 tokens, 8589934592 est)
+srv  update_promp: prompt cache update took 0.02 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 1038
+slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    512, progress = 0.49, t =  22.28 s / 22.98 tokens per second
+slot   operator(): id  0 | task 0 | cached n_tokens = 512, memory_seq_rm [512, end)
+slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.99, t =  45.68 s / 22.42 tokens per second
+slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+slot init_sampler: id  0 | task 0 | init sampler, took 0.13 ms, tokens: text = 1038, total = 1038
+slot print_timing: id  0 | task 0 | prompt eval time =   46984.65 ms /  1038 tokens (   45.26 ms per token,    22.09 tokens per second)
+slot print_timing: id  0 | task 0 |        eval time =   14775.42 ms /    92 tokens (  162.37 ms per token,     6.16 tokens per second)
+slot print_timing: id  0 | task 0 |       total time =   61760.07 ms /  1130 tokens
+slot print_timing: id  0 | task 0 |    graphs reused =         91
+slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+slot      release: id  0 | task 0 | stop processing: n_tokens = 1129, truncated = 0
+srv  update_slots: all slots are idle
+[GIN] 2026/12/20 - 08:49:14 | 200 |     1m0s |       127.0.0.1 | POST     "/api/chat"
+time=2026-12-20T08:49:14.705-08:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2051 prompt=6943 keep=5 new=2051
+srv  server_strea: conv_id= (empty=1)
+slot       select: id  0 | task -1 |  - checking sim = 0.001 (3/2051) > 0.100
+slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 1129, t_last = 183832249
+srv  update_promp: updating prompt cache
+srv   prompt_save:  - saving prompt with length 1129, total state size = 141.139 MiB (draft: 0.000 MiB)
+slot  prompt_save: id  0 | task -1 | prompt cache save took 66.40 ms
+srv   find_better:  - looking for better prompt, base f_keep = 0.003, f_sim = 0.001
+srv   find_better:    - prompt with length    1129, lcp =       3, f_keep = 0.003, f_sim = 0.001
+srv        update:  - cache state: 1 prompts, 141.139 MiB (limits: 8192.000 MiB, 4096 tokens, 65529 est)
+srv        update:    - prompt 0x3728aa0:    1129 tokens, checkpoints:  0,   141.139 MiB
+srv  update_promp: prompt cache update took 66.44 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 95 | processing task, is_child = 0
+slot   operator(): id  0 | task 95 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2051
+slot   operator(): id  0 | task 95 | cached n_tokens = 3, memory_seq_rm [3, end)
+slot print_timing: id  0 | task 95 | prompt processing, n_tokens =    512, progress = 0.25, t =  22.43 s / 22.82 tokens per second
+slot   operator(): id  0 | task 95 | cached n_tokens = 515, memory_seq_rm [515, end)
+slot print_timing: id  0 | task 95 | prompt processing, n_tokens =   1024, progress = 0.50, t =  46.05 s / 22.23 tokens per second
+slot   operator(): id  0 | task 95 | cached n_tokens = 1027, memory_seq_rm [1027, end)
+slot print_timing: id  0 | task 95 | prompt processing, n_tokens =   1536, progress = 0.75, t =  70.89 s / 21.67 tokens per second
+slot   operator(): id  0 | task 95 | cached n_tokens = 1539, memory_seq_rm [1539, end)
+slot init_sampler: id  0 | task 95 | init sampler, took 0.24 ms, tokens: text = 2051, total = 2051
+slot print_timing: id  0 | task 95 | n_gen =    100, tg =   5.50 t/s, tg_3s =   5.56 t/s
+slot print_timing: id  0 | task 95 | n_gen =    117, tg =   5.49 t/s, tg_3s =   5.45 t/s
+slot print_timing: id  0 | task 95 | n_gen =    134, tg =   5.50 t/s, tg_3s =   5.53 t/s
+slot print_timing: id  0 | task 95 | n_gen =    151, tg =   5.49 t/s, tg_3s =   5.41 t/s
+slot print_timing: id  0 | task 95 | n_gen =    168, tg =   5.49 t/s, tg_3s =   5.53 t/s
+slot print_timing: id  0 | task 95 | n_gen =    184, tg =   5.48 t/s, tg_3s =   5.33 t/s
+slot print_timing: id  0 | task 95 | n_gen =    200, tg =   5.46 t/s, tg_3s =   5.31 t/s
+slot print_timing: id  0 | task 95 | n_gen =    217, tg =   5.45 t/s, tg_3s =   5.33 t/s
+slot print_timing: id  0 | task 95 | n_gen =    234, tg =   5.45 t/s, tg_3s =   5.35 t/s
+slot print_timing: id  0 | task 95 | n_gen =    250, tg =   5.43 t/s, tg_3s =   5.22 t/s
+slot print_timing: id  0 | task 95 | n_gen =    266, tg =   5.41 t/s, tg_3s =   5.13 t/s
+slot print_timing: id  0 | task 95 | n_gen =    282, tg =   5.40 t/s, tg_3s =   5.30 t/s
+slot print_timing: id  0 | task 95 | n_gen =    298, tg =   5.40 t/s, tg_3s =   5.31 t/s
+slot print_timing: id  0 | task 95 | n_gen =    314, tg =   5.39 t/s, tg_3s =   5.28 t/s
+slot print_timing: id  0 | task 95 | n_gen =    330, tg =   5.39 t/s, tg_3s =   5.26 t/s
+slot print_timing: id  0 | task 95 | n_gen =    346, tg =   5.38 t/s, tg_3s =   5.29 t/s
+slot print_timing: id  0 | task 95 | n_gen =    362, tg =   5.37 t/s, tg_3s =   5.23 t/s
+slot print_timing: id  0 | task 95 | n_gen =    378, tg =   5.37 t/s, tg_3s =   5.23 t/s
+slot print_timing: id  0 | task 95 | n_gen =    394, tg =   5.36 t/s, tg_3s =   5.15 t/s
+slot print_timing: id  0 | task 95 | n_gen =    410, tg =   5.35 t/s, tg_3s =   5.19 t/s
+slot print_timing: id  0 | task 95 | n_gen =    426, tg =   5.35 t/s, tg_3s =   5.19 t/s
+slot print_timing: id  0 | task 95 | n_gen =    442, tg =   5.34 t/s, tg_3s =   5.22 t/s
+slot print_timing: id  0 | task 95 | n_gen =    458, tg =   5.33 t/s, tg_3s =   5.14 t/s
+slot print_timing: id  0 | task 95 | n_gen =    474, tg =   5.33 t/s, tg_3s =   5.13 t/s
+slot print_timing: id  0 | task 95 | n_gen =    490, tg =   5.32 t/s, tg_3s =   5.12 t/s
+slot print_timing: id  0 | task 95 | n_gen =    506, tg =   5.31 t/s, tg_3s =   5.06 t/s
+slot print_timing: id  0 | task 95 | n_gen =    522, tg =   5.30 t/s, tg_3s =   5.09 t/s
+slot print_timing: id  0 | task 95 | n_gen =    538, tg =   5.30 t/s, tg_3s =   5.14 t/s
+slot print_timing: id  0 | task 95 | n_gen =    554, tg =   5.30 t/s, tg_3s =   5.22 t/s
+slot print_timing: id  0 | task 95 | n_gen =    570, tg =   5.30 t/s, tg_3s =   5.26 t/s
+slot print_timing: id  0 | task 95 | n_gen =    586, tg =   5.29 t/s, tg_3s =   5.15 t/s
+slot print_timing: id  0 | task 95 | n_gen =    602, tg =   5.29 t/s, tg_3s =   5.21 t/s
+slot print_timing: id  0 | task 95 | n_gen =    618, tg =   5.29 t/s, tg_3s =   5.20 t/s
+slot print_timing: id  0 | task 95 | n_gen =    634, tg =   5.28 t/s, tg_3s =   5.14 t/s
+slot print_timing: id  0 | task 95 | n_gen =    650, tg =   5.28 t/s, tg_3s =   5.02 t/s
+slot print_timing: id  0 | task 95 | n_gen =    666, tg =   5.27 t/s, tg_3s =   5.00 t/s
+slot print_timing: id  0 | task 95 | n_gen =    682, tg =   5.26 t/s, tg_3s =   5.02 t/s
+slot print_timing: id  0 | task 95 | n_gen =    697, tg =   5.26 t/s, tg_3s =   4.96 t/s
+slot print_timing: id  0 | task 95 | n_gen =    712, tg =   5.25 t/s, tg_3s =   4.96 t/s
+slot print_timing: id  0 | task 95 | n_gen =    727, tg =   5.24 t/s, tg_3s =   4.83 t/s
+slot print_timing: id  0 | task 95 | n_gen =    742, tg =   5.23 t/s, tg_3s =   4.97 t/s
+slot print_timing: id  0 | task 95 | n_gen =    757, tg =   5.23 t/s, tg_3s =   5.00 t/s
+slot print_timing: id  0 | task 95 | n_gen =    772, tg =   5.22 t/s, tg_3s =   5.00 t/s
+slot print_timing: id  0 | task 95 | n_gen =    787, tg =   5.22 t/s, tg_3s =   4.95 t/s
+slot print_timing: id  0 | task 95 | n_gen =    802, tg =   5.21 t/s, tg_3s =   4.94 t/s
+slot print_timing: id  0 | task 95 | n_gen =    817, tg =   5.21 t/s, tg_3s =   4.99 t/s
+slot print_timing: id  0 | task 95 | n_gen =    832, tg =   5.20 t/s, tg_3s =   4.94 t/s
+slot print_timing: id  0 | task 95 | n_gen =    847, tg =   5.20 t/s, tg_3s =   4.97 t/s
+slot print_timing: id  0 | task 95 | n_gen =    862, tg =   5.19 t/s, tg_3s =   4.92 t/s
+slot print_timing: id  0 | task 95 | n_gen =    877, tg =   5.19 t/s, tg_3s =   4.95 t/s
+slot print_timing: id  0 | task 95 | n_gen =    892, tg =   5.18 t/s, tg_3s =   4.90 t/s
+slot print_timing: id  0 | task 95 | n_gen =    907, tg =   5.18 t/s, tg_3s =   4.99 t/s
+slot print_timing: id  0 | task 95 | n_gen =    922, tg =   5.18 t/s, tg_3s =   4.90 t/s
+slot print_timing: id  0 | task 95 | n_gen =    937, tg =   5.17 t/s, tg_3s =   4.98 t/s
+slot print_timing: id  0 | task 95 | n_gen =    952, tg =   5.17 t/s, tg_3s =   4.89 t/s
+slot print_timing: id  0 | task 95 | n_gen =    967, tg =   5.16 t/s, tg_3s =   4.89 t/s
+slot print_timing: id  0 | task 95 | n_gen =    982, tg =   5.16 t/s, tg_3s =   4.84 t/s
+slot print_timing: id  0 | task 95 | n_gen =    997, tg =   5.15 t/s, tg_3s =   4.80 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1012, tg =   5.15 t/s, tg_3s =   4.82 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1027, tg =   5.14 t/s, tg_3s =   4.84 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1041, tg =   5.14 t/s, tg_3s =   4.66 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1055, tg =   5.13 t/s, tg_3s =   4.58 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1070, tg =   5.12 t/s, tg_3s =   4.75 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1085, tg =   5.12 t/s, tg_3s =   4.78 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1100, tg =   5.11 t/s, tg_3s =   4.79 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1115, tg =   5.11 t/s, tg_3s =   4.86 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1130, tg =   5.10 t/s, tg_3s =   4.85 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1145, tg =   5.10 t/s, tg_3s =   4.84 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1160, tg =   5.10 t/s, tg_3s =   4.82 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1175, tg =   5.09 t/s, tg_3s =   4.82 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1190, tg =   5.09 t/s, tg_3s =   4.82 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1205, tg =   5.09 t/s, tg_3s =   4.81 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1220, tg =   5.08 t/s, tg_3s =   4.82 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1235, tg =   5.08 t/s, tg_3s =   4.79 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1250, tg =   5.07 t/s, tg_3s =   4.76 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1265, tg =   5.07 t/s, tg_3s =   4.71 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1279, tg =   5.07 t/s, tg_3s =   4.65 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1294, tg =   5.06 t/s, tg_3s =   4.76 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1309, tg =   5.06 t/s, tg_3s =   4.75 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1324, tg =   5.05 t/s, tg_3s =   4.73 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1339, tg =   5.05 t/s, tg_3s =   4.71 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1354, tg =   5.05 t/s, tg_3s =   4.73 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1369, tg =   5.04 t/s, tg_3s =   4.67 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1383, tg =   5.04 t/s, tg_3s =   4.65 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1397, tg =   5.03 t/s, tg_3s =   4.60 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1411, tg =   5.03 t/s, tg_3s =   4.57 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1425, tg =   5.02 t/s, tg_3s =   4.63 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1439, tg =   5.02 t/s, tg_3s =   4.61 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1453, tg =   5.01 t/s, tg_3s =   4.63 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1467, tg =   5.01 t/s, tg_3s =   4.63 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1481, tg =   5.01 t/s, tg_3s =   4.53 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1495, tg =   5.00 t/s, tg_3s =   4.56 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1509, tg =   5.00 t/s, tg_3s =   4.61 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1523, tg =   4.99 t/s, tg_3s =   4.59 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1537, tg =   4.99 t/s, tg_3s =   4.52 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1551, tg =   4.98 t/s, tg_3s =   4.37 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1565, tg =   4.98 t/s, tg_3s =   4.42 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1579, tg =   4.97 t/s, tg_3s =   4.47 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1593, tg =   4.97 t/s, tg_3s =   4.48 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1607, tg =   4.96 t/s, tg_3s =   4.49 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1621, tg =   4.96 t/s, tg_3s =   4.52 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1635, tg =   4.95 t/s, tg_3s =   4.53 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1649, tg =   4.95 t/s, tg_3s =   4.48 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1663, tg =   4.94 t/s, tg_3s =   4.47 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1677, tg =   4.94 t/s, tg_3s =   4.40 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1691, tg =   4.94 t/s, tg_3s =   4.48 t/s
+slot print_timing: id  0 | task 95 | n_gen =   1705, tg =   4.93 t/s, tg_3s =   4.54 t/s
+slot print_timing: id  0 | task 95 | prompt eval time =   96880.34 ms /  2048 tokens (   47.30 ms per token,    21.14 tokens per second)
+slot print_timing: id  0 | task 95 |        eval time =  345725.63 ms /  1706 tokens (  202.77 ms per token,     4.93 tokens per second)
+slot print_timing: id  0 | task 95 |       total time =  442605.97 ms /  3754 tokens
+slot print_timing: id  0 | task 95 |    graphs reused =       1789
+slot print_timing: id  0 | task 95 |   graph reallocs =          0    /     0        (same size) / (changed size)
+slot      release: id  0 | task 95 | stop processing: n_tokens = 3756, truncated = 0
+srv  update_slots: all slots are idle
+[GIN] 2026/12/20 - 08:56:37 | 200 |    7m20s |       127.0.0.1 | POST     "/api/chat"
+time=2026-12-20T08:56:37.393-08:00 level=WARN source=llama_server.go:363 msg="truncating input prompt" limit=2051 prompt=4392 keep=5 new=2051
+srv  server_strea: conv_id= (empty=1)
+slot       select: id  0 | task -1 |  - checking sim = 0.002 (5/2051) > 0.100
+slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 3756, t_last = 626524296
+srv  update_promp: updating prompt cache
+srv   prompt_save:  - saving prompt with length 3756, total state size = 469.544 MiB (draft: 0.000 MiB)
+slot  prompt_save: id  0 | task -1 | prompt cache save took 219.05 ms
+srv   find_better:  - looking for better prompt, base f_keep = 0.001, f_sim = 0.002
+srv   find_better:    - prompt with length    1129, lcp =       3, f_keep = 0.003, f_sim = 0.001
+srv   find_better:    - prompt with length    3756, lcp =       5, f_keep = 0.001, f_sim = 0.002
+srv        update:  - cache state: 2 prompts, 610.682 MiB (limits: 8192.000 MiB, 4096 tokens, 65529 est)
+srv        update:    - prompt 0x3728aa0:    1129 tokens, checkpoints:  0,   141.139 MiB
+srv        update:    - prompt 0x372f390:    3756 tokens, checkpoints:  0,   469.544 MiB
+srv  update_promp: prompt cache update took 219.09 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 1805 | processing task, is_child = 0
+slot   operator(): id  0 | task 1805 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 2051
+slot   operator(): id  0 | task 1805 | cached n_tokens = 5, memory_seq_rm [5, end)
+slot print_timing: id  0 | task 1805 | prompt processing, n_tokens =    512, progress = 0.25, t =  22.51 s / 22.75 tokens per second
+slot   operator(): id  0 | task 1805 | cached n_tokens = 517, memory_seq_rm [517, end)
+slot print_timing: id  0 | task 1805 | prompt processing, n_tokens =   1024, progress = 0.50, t =  46.21 s / 22.16 tokens per second
+slot   operator(): id  0 | task 1805 | cached n_tokens = 1029, memory_seq_rm [1029, end)
+slot print_timing: id  0 | task 1805 | prompt processing, n_tokens =   1536, progress = 0.75, t =  70.95 s / 21.65 tokens per second
+slot   operator(): id  0 | task 1805 | cached n_tokens = 1541, memory_seq_rm [1541, end)
+slot init_sampler: id  0 | task 1805 | init sampler, took 0.24 ms, tokens: text = 2051, total = 2051
+slot print_timing: id  0 | task 1805 | n_gen =    100, tg =   5.47 t/s, tg_3s =   5.52 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    117, tg =   5.46 t/s, tg_3s =   5.40 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    134, tg =   5.44 t/s, tg_3s =   5.34 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    151, tg =   5.43 t/s, tg_3s =   5.32 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    167, tg =   5.41 t/s, tg_3s =   5.23 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    183, tg =   5.40 t/s, tg_3s =   5.32 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    199, tg =   5.39 t/s, tg_3s =   5.30 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    215, tg =   5.38 t/s, tg_3s =   5.28 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    232, tg =   5.38 t/s, tg_3s =   5.32 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    248, tg =   5.37 t/s, tg_3s =   5.30 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    264, tg =   5.36 t/s, tg_3s =   5.08 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    279, tg =   5.34 t/s, tg_3s =   5.00 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    295, tg =   5.33 t/s, tg_3s =   5.18 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    312, tg =   5.33 t/s, tg_3s =   5.35 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    328, tg =   5.32 t/s, tg_3s =   5.25 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    344, tg =   5.31 t/s, tg_3s =   5.02 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    360, tg =   5.31 t/s, tg_3s =   5.25 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    376, tg =   5.30 t/s, tg_3s =   5.29 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    392, tg =   5.30 t/s, tg_3s =   5.30 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    408, tg =   5.30 t/s, tg_3s =   5.23 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    424, tg =   5.30 t/s, tg_3s =   5.17 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    440, tg =   5.29 t/s, tg_3s =   5.20 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    456, tg =   5.29 t/s, tg_3s =   5.24 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    472, tg =   5.29 t/s, tg_3s =   5.25 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    488, tg =   5.29 t/s, tg_3s =   5.31 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    504, tg =   5.29 t/s, tg_3s =   5.28 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    520, tg =   5.29 t/s, tg_3s =   5.20 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    536, tg =   5.28 t/s, tg_3s =   5.13 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    552, tg =   5.28 t/s, tg_3s =   5.12 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    568, tg =   5.27 t/s, tg_3s =   5.00 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    584, tg =   5.26 t/s, tg_3s =   5.08 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    600, tg =   5.26 t/s, tg_3s =   5.09 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    615, tg =   5.25 t/s, tg_3s =   4.99 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    631, tg =   5.25 t/s, tg_3s =   5.05 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    647, tg =   5.24 t/s, tg_3s =   5.04 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    663, tg =   5.24 t/s, tg_3s =   5.04 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    678, tg =   5.23 t/s, tg_3s =   5.00 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    694, tg =   5.23 t/s, tg_3s =   5.04 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    710, tg =   5.22 t/s, tg_3s =   5.04 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    726, tg =   5.22 t/s, tg_3s =   5.03 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    741, tg =   5.21 t/s, tg_3s =   4.99 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    757, tg =   5.21 t/s, tg_3s =   5.03 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    772, tg =   5.20 t/s, tg_3s =   4.95 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    787, tg =   5.20 t/s, tg_3s =   4.92 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    802, tg =   5.19 t/s, tg_3s =   4.92 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    817, tg =   5.19 t/s, tg_3s =   4.87 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    832, tg =   5.18 t/s, tg_3s =   4.88 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    847, tg =   5.17 t/s, tg_3s =   4.88 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    862, tg =   5.17 t/s, tg_3s =   4.87 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    877, tg =   5.16 t/s, tg_3s =   4.83 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    892, tg =   5.16 t/s, tg_3s =   4.89 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    907, tg =   5.15 t/s, tg_3s =   4.87 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    922, tg =   5.15 t/s, tg_3s =   4.86 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    937, tg =   5.14 t/s, tg_3s =   4.86 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    952, tg =   5.14 t/s, tg_3s =   4.84 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    967, tg =   5.13 t/s, tg_3s =   4.85 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    982, tg =   5.13 t/s, tg_3s =   4.83 t/s
+slot print_timing: id  0 | task 1805 | n_gen =    997, tg =   5.12 t/s, tg_3s =   4.84 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1012, tg =   5.12 t/s, tg_3s =   4.82 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1027, tg =   5.11 t/s, tg_3s =   4.78 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1042, tg =   5.11 t/s, tg_3s =   4.73 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1057, tg =   5.10 t/s, tg_3s =   4.70 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1072, tg =   5.10 t/s, tg_3s =   4.72 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1087, tg =   5.09 t/s, tg_3s =   4.74 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1102, tg =   5.08 t/s, tg_3s =   4.73 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1117, tg =   5.08 t/s, tg_3s =   4.74 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1132, tg =   5.08 t/s, tg_3s =   4.77 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1147, tg =   5.07 t/s, tg_3s =   4.74 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1161, tg =   5.07 t/s, tg_3s =   4.63 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1176, tg =   5.06 t/s, tg_3s =   4.74 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1191, tg =   5.06 t/s, tg_3s =   4.77 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1206, tg =   5.05 t/s, tg_3s =   4.72 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1221, tg =   5.05 t/s, tg_3s =   4.71 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1236, tg =   5.04 t/s, tg_3s =   4.75 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1251, tg =   5.04 t/s, tg_3s =   4.75 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1266, tg =   5.04 t/s, tg_3s =   4.73 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1281, tg =   5.03 t/s, tg_3s =   4.71 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1295, tg =   5.03 t/s, tg_3s =   4.58 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1309, tg =   5.02 t/s, tg_3s =   4.66 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1323, tg =   5.02 t/s, tg_3s =   4.64 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1337, tg =   5.01 t/s, tg_3s =   4.65 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1351, tg =   5.01 t/s, tg_3s =   4.59 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1365, tg =   5.00 t/s, tg_3s =   4.62 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1380, tg =   5.00 t/s, tg_3s =   4.68 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1394, tg =   5.00 t/s, tg_3s =   4.56 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1408, tg =   4.99 t/s, tg_3s =   4.57 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1422, tg =   4.99 t/s, tg_3s =   4.59 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1436, tg =   4.98 t/s, tg_3s =   4.58 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1450, tg =   4.98 t/s, tg_3s =   4.52 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1464, tg =   4.97 t/s, tg_3s =   4.41 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1478, tg =   4.97 t/s, tg_3s =   4.65 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1492, tg =   4.96 t/s, tg_3s =   4.63 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1506, tg =   4.96 t/s, tg_3s =   4.66 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1521, tg =   4.96 t/s, tg_3s =   4.69 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1535, tg =   4.96 t/s, tg_3s =   4.60 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1549, tg =   4.95 t/s, tg_3s =   4.58 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1563, tg =   4.95 t/s, tg_3s =   4.47 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1577, tg =   4.94 t/s, tg_3s =   4.54 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1591, tg =   4.94 t/s, tg_3s =   4.45 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1605, tg =   4.93 t/s, tg_3s =   4.52 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1619, tg =   4.93 t/s, tg_3s =   4.41 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1633, tg =   4.92 t/s, tg_3s =   4.45 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1647, tg =   4.92 t/s, tg_3s =   4.47 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1661, tg =   4.92 t/s, tg_3s =   4.41 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1675, tg =   4.91 t/s, tg_3s =   4.51 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1689, tg =   4.91 t/s, tg_3s =   4.51 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1703, tg =   4.90 t/s, tg_3s =   4.50 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1717, tg =   4.90 t/s, tg_3s =   4.31 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1731, tg =   4.89 t/s, tg_3s =   4.37 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1745, tg =   4.89 t/s, tg_3s =   4.49 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1759, tg =   4.89 t/s, tg_3s =   4.54 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1773, tg =   4.88 t/s, tg_3s =   4.52 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1787, tg =   4.88 t/s, tg_3s =   4.54 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1801, tg =   4.88 t/s, tg_3s =   4.46 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1815, tg =   4.87 t/s, tg_3s =   4.36 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1829, tg =   4.87 t/s, tg_3s =   4.46 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1843, tg =   4.87 t/s, tg_3s =   4.40 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1857, tg =   4.86 t/s, tg_3s =   4.41 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1871, tg =   4.86 t/s, tg_3s =   4.42 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1885, tg =   4.86 t/s, tg_3s =   4.40 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1899, tg =   4.85 t/s, tg_3s =   4.34 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1912, tg =   4.85 t/s, tg_3s =   4.33 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1926, tg =   4.84 t/s, tg_3s =   4.41 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1940, tg =   4.84 t/s, tg_3s =   4.44 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1954, tg =   4.84 t/s, tg_3s =   4.41 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1968, tg =   4.83 t/s, tg_3s =   4.39 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1981, tg =   4.83 t/s, tg_3s =   4.29 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   1995, tg =   4.83 t/s, tg_3s =   4.44 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   2009, tg =   4.82 t/s, tg_3s =   4.38 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   2023, tg =   4.82 t/s, tg_3s =   4.46 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   2037, tg =   4.82 t/s, tg_3s =   4.39 t/s
+slot   operator(): id  0 | task 1805 | slot context shift, n_keep = 5, n_left = 4090, n_discard = 2045
+slot print_timing: id  0 | task 1805 | n_gen =   2051, tg =   4.81 t/s, tg_3s =   4.39 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   2065, tg =   4.81 t/s, tg_3s =   4.52 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   2079, tg =   4.81 t/s, tg_3s =   4.55 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   2093, tg =   4.81 t/s, tg_3s =   4.55 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   2107, tg =   4.81 t/s, tg_3s =   4.52 t/s
+slot print_timing: id  0 | task 1805 | n_gen =   2121, tg =   4.80 t/s, tg_3s =   4.50 t/s
+slot print_timing: id  0 | task 1805 | prompt eval time =   97251.65 ms /  2046 tokens (   47.53 ms per token,    21.04 tokens per second)
+slot print_timing: id  0 | task 1805 |        eval time =  443509.92 ms /  2131 tokens (  208.22 ms per token,     4.80 tokens per second)
+slot print_timing: id  0 | task 1805 |       total time =  540761.57 ms /  4177 tokens
+slot print_timing: id  0 | task 1805 |    graphs reused =       3910
+slot print_timing: id  0 | task 1805 |   graph reallocs =          0    /     0        (same size) / (changed size)
+slot      release: id  0 | task 1805 | stop processing: n_tokens = 2136, truncated = 1
+srv  update_slots: all slots are idle
+[GIN] 2026/12/20 - 09:05:38 | 200 |     9m0s |       127.0.0.1 | POST     "/api/chat"
+srv  server_strea: conv_id= (empty=1)
+slot       select: id  0 | task -1 |  - checking sim = 0.005 (3/623) > 0.100
+slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 2136, t_last = 1167521027
+srv  update_promp: updating prompt cache
+srv   prompt_save:  - saving prompt with length 2136, total state size = 267.025 MiB (draft: 0.000 MiB)
+slot  prompt_save: id  0 | task -1 | prompt cache save took 121.11 ms
+srv   find_better:  - looking for better prompt, base f_keep = 0.001, f_sim = 0.005
+srv   find_better:    - prompt with length    1129, lcp =       3, f_keep = 0.003, f_sim = 0.005
+srv   find_better:    - prompt with length    3756, lcp =       3, f_keep = 0.001, f_sim = 0.005
+srv   find_better:    - prompt with length    2136, lcp =       3, f_keep = 0.001, f_sim = 0.005
+srv        update:  - cache state: 3 prompts, 877.708 MiB (limits: 8192.000 MiB, 4096 tokens, 65529 est)
+srv        update:    - prompt 0x3728aa0:    1129 tokens, checkpoints:  0,   141.139 MiB
+srv        update:    - prompt 0x372f390:    3756 tokens, checkpoints:  0,   469.544 MiB
+srv        update:    - prompt 0x36f0d50:    2136 tokens, checkpoints:  0,   267.025 MiB
+srv  update_promp: prompt cache update took 121.15 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 3940 | processing task, is_child = 0
+slot   operator(): id  0 | task 3940 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 623
+slot   operator(): id  0 | task 3940 | cached n_tokens = 3, memory_seq_rm [3, end)
+slot print_timing: id  0 | task 3940 | prompt processing, n_tokens =    512, progress = 0.83, t =  22.47 s / 22.79 tokens per second
+slot   operator(): id  0 | task 3940 | cached n_tokens = 515, memory_seq_rm [515, end)
+slot init_sampler: id  0 | task 3940 | init sampler, took 0.09 ms, tokens: text = 623, total = 623
+slot print_timing: id  0 | task 3940 | n_gen =    100, tg =   6.82 t/s, tg_3s =   6.89 t/s
+slot print_timing: id  0 | task 3940 | n_gen =    120, tg =   6.79 t/s, tg_3s =   6.66 t/s
+slot print_timing: id  0 | task 3940 | prompt eval time =   27725.55 ms /   620 tokens (   44.72 ms per token,    22.36 tokens per second)
+slot print_timing: id  0 | task 3940 |        eval time =   18401.74 ms /   126 tokens (  147.21 ms per token,     6.79 tokens per second)
+slot print_timing: id  0 | task 3940 |       total time =   46127.29 ms /   746 tokens
+slot print_timing: id  0 | task 3940 |    graphs reused =       4034
+slot print_timing: id  0 | task 3940 |   graph reallocs =          0    /     0        (same size) / (changed size)
+slot      release: id  0 | task 3940 | stop processing: n_tokens = 748, truncated = 0
+srv  update_slots: all slots are idle
+[GIN] 2026/12/20 - 09:06:26 | 200 |   46.25s |       127.0.0.1 | POST     "/api/chat"
+srv  server_strea: conv_id= (empty=1)
+slot       select: id  0 | task -1 |  - checking sim = 0.401 (142/354) > 0.100
+slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.401 (> 0.100 thold), f_keep = 0.190
+srv  update_promp: updating prompt cache
+srv   prompt_save:  - saving prompt with length 748, total state size = 93.509 MiB (draft: 0.000 MiB)
+slot  prompt_save: id  0 | task -1 | prompt cache save took 42.50 ms
+srv   find_better:  - looking for better prompt, base f_keep = 0.190, f_sim = 0.401
+srv   find_better:    - prompt with length    1129, lcp =       3, f_keep = 0.003, f_sim = 0.008
+srv   find_better:    - prompt with length    3756, lcp =       3, f_keep = 0.001, f_sim = 0.008
+srv   find_better:    - prompt with length    2136, lcp =       3, f_keep = 0.001, f_sim = 0.008
+srv   find_better:    - prompt with length     748, lcp =     142, f_keep = 0.190, f_sim = 0.401
+srv        update:  - cache state: 4 prompts, 971.217 MiB (limits: 8192.000 MiB, 4096 tokens, 65529 est)
+srv        update:    - prompt 0x3728aa0:    1129 tokens, checkpoints:  0,   141.139 MiB
+srv        update:    - prompt 0x372f390:    3756 tokens, checkpoints:  0,   469.544 MiB
+srv        update:    - prompt 0x36f0d50:    2136 tokens, checkpoints:  0,   267.025 MiB
+srv        update:    - prompt 0x43e1000:     748 tokens, checkpoints:  0,    93.509 MiB
+srv  update_promp: prompt cache update took 42.53 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 4068 | processing task, is_child = 0
+slot   operator(): id  0 | task 4068 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 354
+slot   operator(): id  0 | task 4068 | cached n_tokens = 142, memory_seq_rm [142, end)
+slot init_sampler: id  0 | task 4068 | init sampler, took 0.05 ms, tokens: text = 354, total = 354
+slot print_timing: id  0 | task 4068 | n_gen =    100, tg =   7.11 t/s, tg_3s =   7.18 t/s
+slot print_timing: id  0 | task 4068 | n_gen =    122, tg =   7.13 t/s, tg_3s =   7.24 t/s
+slot print_timing: id  0 | task 4068 | n_gen =    144, tg =   7.15 t/s, tg_3s =   7.23 t/s
+slot print_timing: id  0 | task 4068 | prompt eval time =    9420.38 ms /   212 tokens (   44.44 ms per token,    22.50 tokens per second)
+slot print_timing: id  0 | task 4068 |        eval time =   21695.65 ms /   156 tokens (  139.97 ms per token,     7.14 tokens per second)
+slot print_timing: id  0 | task 4068 |       total time =   31116.03 ms /   368 tokens
+slot print_timing: id  0 | task 4068 |    graphs reused =       4188
+slot print_timing: id  0 | task 4068 |   graph reallocs =          0    /     0        (same size) / (changed size)
+slot      release: id  0 | task 4068 | stop processing: n_tokens = 509, truncated = 0
+srv  update_slots: all slots are idle
+[GIN] 2026/12/20 - 09:06:57 | 200 |   31.21s |       127.0.0.1 | POST     "/api/chat"
